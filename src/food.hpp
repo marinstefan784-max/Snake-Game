@@ -1,5 +1,5 @@
-#ifndef FOOD_H_INCLUDED
-#define FOOD_H_INCLUDED
+#ifndef FOOD_HPP_INCLUDED
+#define FOOD_HPP_INCLUDED
 #include <raylib.h>
 #include <deque>
 
