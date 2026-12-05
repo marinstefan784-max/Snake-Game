@@ -1,5 +1,5 @@
-#ifndef HELPER_H_INCLUDED
-#define HELPER_H_INCLUDED
+#ifndef HELPER_HPP_INCLUDED
+#define HELPER_HPP_INCLUDED
 #pragma once
 #include <raylib.h>
 #include <deque>
@@ -32,4 +32,4 @@ bool elementInDeck(Vector2 element, std::deque<Vector2> deque);
 bool eventTriggered(double interval);
 
 
-#endif // HELPER_H_INCLUDED
+#endif // HELPER_HPP_INCLUDED
