@@ -21,4 +21,4 @@ class Food{
         // Finds a random cell that is not occupied by any segment of the snake.
         Vector2 generateRandomPos(std::deque<Vector2> snakeBody);
 };
-#endif //FOOD_H_INCLUDED
+#endif //FOOD_HPP_INCLUDED
