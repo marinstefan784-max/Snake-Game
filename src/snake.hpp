@@ -1,5 +1,5 @@
-#ifndef SNAKE_H_INCLUDED
-#define SNAKE_H_INCLUDED
+#ifndef SNAKE_HPP_INCLUDED
+#define SNAKE_HPP_INCLUDED
 
 #pragma once
 #include <raylib.h>
