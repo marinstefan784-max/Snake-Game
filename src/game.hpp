@@ -68,4 +68,4 @@ class Game{
         // Writes a new high score to persistent storage.
         void SaveHighScore();
 };
-#endif //GAME_H_INCLUDED
+#endif //GAME_HPP_INCLUDED
