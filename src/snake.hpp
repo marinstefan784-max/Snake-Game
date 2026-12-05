@@ -36,4 +36,4 @@ class Snake{
         // Extends a segment toward the neighboring grid position.
         void DrawRoundedEnd(Vector2 dir, float px, float py);
 };
-#endif // SNAKE_H_INCLUDED
+#endif // SNAKE_HPP_INCLUDED
