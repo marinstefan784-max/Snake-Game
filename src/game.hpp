@@ -1,5 +1,5 @@
-#ifndef GAME_H_INCLUDED
-#define GAME_H_INCLUDED
+#ifndef GAME_HPP_INCLUDED
+#define GAME_HPP_INCLUDED
 
 #include "snake.hpp"
 #include "food.hpp"
